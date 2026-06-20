@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #faf7f2;
+  color: #5c5348;
+}
+
+::selection {
+  background: #c67b5c;
+  color: white;
+}
+
+.soft-plant {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.45;
+}
